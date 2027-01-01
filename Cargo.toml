@@ -5,10 +5,7 @@ authors = ["Adam Greig <adam@adamgreig.com>"]
 edition = "2024"
 repository = "https://github.com/adamgreig/x7dap"
 license = "Apache-2.0 OR MIT"
-description = "Program 7-series FPGAs using CMSIS-DAP probes"
-
-[patch.crates-io]
-#jtagdap = { path = "/home/adam/Projects/jtagdap" }
+description = "Program 7-series FPGAs using probe-rs debug probes"
 
 [dependencies]
 log = "0.4.29"
@@ -19,5 +16,6 @@ num_enum = "0.7.5"
 clap = { version = "4.5.53", features = ["cargo", "unicode"] }
 clap-num = "1.2.0"
 indicatif = "0.18.3"
-spi-flash = "0.3.0"
-jtagdap = "0.1.1"
+spi-flash = "0.4"
+bitvec = "1"
+probe-rs = { version = "0.32", git = "https://github.com/probe-rs/probe-rs.git", rev = "2eedde39c4ae54126e3e680b7c137a13ba189c28", default-features = false }
