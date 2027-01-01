@@ -18,4 +18,4 @@ clap-num = "1.2.0"
 indicatif = "0.18.3"
 spi-flash = "0.4"
 bitvec = "1"
-probe-rs = { version = "0.32", git = "https://github.com/probe-rs/probe-rs.git", rev = "187f19a8ce463e75470f48583fb3a3986403b145", default-features = false }
+probe-rs = { version = "0.32", git = "https://github.com/probe-rs/probe-rs.git", rev = "2eedde39c4ae54126e3e680b7c137a13ba189c28", default-features = false }

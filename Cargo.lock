@@ -81,18 +81,18 @@ checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
 
 [[package]]
 name = "bitfield"
-version = "0.20.0"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2b56e92e42c7e82416925c583156d76ae1d3d83fa5133c379173319dbe1ad51e"
+checksum = "c5595862ba351abb946386ea2dd4ab4d1787f0b8fc4f5a9a9be3ce016d486841"
 dependencies = [
  "bitfield-macros",
 ]
 
 [[package]]
 name = "bitfield-macros"
-version = "0.20.0"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11499bf38d9079be6f0f993f9d033ab3cc4dbd66bd5a51a63b6310ea689f534b"
+checksum = "5ae4c881f64d1eaa303ef9d7ff1985eca1e03e6ff8d15c3ab949744cc4ad7e38"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -540,9 +540,9 @@ checksum = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
 
 [[package]]
 name = "itertools"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -699,9 +699,9 @@ dependencies = [
 
 [[package]]
 name = "nix"
-version = "0.31.3"
+version = "0.32.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
+checksum = "77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if",
@@ -859,7 +859,7 @@ checksum = "4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958"
 [[package]]
 name = "probe-rs"
 version = "0.32.0"
-source = "git+https://github.com/probe-rs/probe-rs.git?rev=187f19a8ce463e75470f48583fb3a3986403b145#187f19a8ce463e75470f48583fb3a3986403b145"
+source = "git+https://github.com/probe-rs/probe-rs.git?rev=2eedde39c4ae54126e3e680b7c137a13ba189c28#2eedde39c4ae54126e3e680b7c137a13ba189c28"
 dependencies = [
  "anyhow",
  "bitfield",
@@ -869,7 +869,7 @@ dependencies = [
  "itertools",
  "jep106 0.3.0",
  "md-5",
- "nix 0.31.3",
+ "nix 0.32.0",
  "nusb",
  "parking_lot",
  "probe-rs-target",
@@ -886,7 +886,7 @@ dependencies = [
 [[package]]
 name = "probe-rs-target"
 version = "0.32.0"
-source = "git+https://github.com/probe-rs/probe-rs.git?rev=187f19a8ce463e75470f48583fb3a3986403b145#187f19a8ce463e75470f48583fb3a3986403b145"
+source = "git+https://github.com/probe-rs/probe-rs.git?rev=2eedde39c4ae54126e3e680b7c137a13ba189c28#2eedde39c4ae54126e3e680b7c137a13ba189c28"
 dependencies = [
  "base64",
  "indexmap",
